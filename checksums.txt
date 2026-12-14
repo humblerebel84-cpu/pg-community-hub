@@ -1,5 +1,11 @@
-PersonaGuardian-v0.1.0-dogfood.apk
-Version: 0.1.0 (versionCode 1) — Android 8.0+ (API 26)
-Size: 32397641 bytes (30.90 MB)
-SHA-256: ADCFB4E41A6279725A935EE92C87457C6454A44A74244CEDC41FF0FDF5C7E331
-Signing certificate: CN=Persona Guardian (cert SHA-256 0f6bf989073a2e07cb433ebeee1fb812894eb3f93523ce68f110a010977b98a3)
+PersonaGuardian-v0.2.0-dogfood.apk
+Version: 0.2.0 (versionCode 2) — Android 8.0+ (API 26)
+Size: 23411224 bytes (22.33 MB)
+SHA-256: 6d5bfe8fa791837b6e05421d02cf524281b8bd42e4bc63812328e111bed3b4f3
+Signing certificate: CN=Persona Guardian (cert SHA-256 5d5952832e1d88378c95a405df866ea107dd97864d2776996635b685eb401635)
+
+PersonaGuardian-v3.0.0-Setup.exe
+Version: 3.0.0 (bundled with v0.2.0-dogfood) — Windows 10/11 (x64)
+Size: 6231095 bytes (5.94 MB)
+SHA-256: 3cec0bbc791b697b45757b25053c8a9395d5e4da1ee1844471ac070a3c0861a7
+Signing: Unsigned beta installer (SmartScreen More info -> Run anyway)
