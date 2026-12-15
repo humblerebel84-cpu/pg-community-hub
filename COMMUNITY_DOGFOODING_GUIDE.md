@@ -1,6 +1,6 @@
 # Persona Guardian — Community Dogfooding Guide 🛡️
 
-Welcome to the **Persona Guardian Beta Dogfooding Program (`v0.2.0-dogfood`)**! This guide covers installation, checksum verification, identity sandboxing, and testing workflows for both **Android (`v0.2.0`)** and **Windows Desktop (`v3.0.0`)**.
+Welcome to the **Persona Guardian Beta Dogfooding Program (`v0.3.0-dogfood`)**! This guide covers installation, checksum verification, identity sandboxing, and testing workflows for **Android (`v0.3.0`)**, **Windows Desktop (`v0.3.0`)**, and the **Chrome/Firefox Browser Extension (`0.3.0`)**.
 
 ---
 
@@ -14,19 +14,19 @@ As a dogfood tester, your role is simply to use your everyday apps and websites 
 
 ---
 
-## 📥 Android Installation & Setup (`v0.2.0`, Android 8.0+)
+## 📥 Android Installation & Setup (`v0.3.0`, Android 8.0+)
 
 ### 1. Download, Verify & Install
-- **GitHub Release (`v0.2.0-dogfood`):** https://github.com/humblerebel84-cpu/pg-community-hub/releases/tag/v0.2.0-dogfood  
-  *(Direct APK: `https://github.com/humblerebel84-cpu/pg-community-hub/releases/download/v0.2.0-dogfood/PersonaGuardian-v0.2.0-dogfood.apk`)*
+- **GitHub Release (`v0.3.0-dogfood`):** https://github.com/humblerebel84-cpu/pg-community-hub/releases/tag/v0.3.0-dogfood  
+  *(Direct APK: `https://github.com/humblerebel84-cpu/pg-community-hub/releases/download/v0.3.0-dogfood/PersonaGuardian-v0.3.0-dogfood.apk`)*
 - **Live Beta Portal:** https://pg-api-111313389599.asia-south1.run.app/download  
-  *(Direct binary: `https://pg-api-111313389599.asia-south1.run.app/download/PersonaGuardian-v0.2.0-dogfood.apk`)*
-- **File Size:** `23,411,224 bytes` (22.33 MB)
-- **SHA-256 Checksum Proof:** `6d5bfe8fa791837b6e05421d02cf524281b8bd42e4bc63812328e111bed3b4f3`
+  *(Direct binary: `https://pg-api-111313389599.asia-south1.run.app/download/PersonaGuardian-v0.3.0-dogfood.apk`)*
+- **File Size:** `23,307,107 bytes` (22.23 MB)
+- **SHA-256 Checksum Proof:** `7681f5aa96ef868ad9257adea3cd4086f3b7b499829932773542bcd77e31ac02`
 - **Signing:** Official Release Keystore (`CN=Persona Guardian`, cert SHA-256 `5d5952832e1d88378c95a405df866ea107dd97864d2776996635b685eb401635`).
 
 > [!WARNING]
-> **Upgrading from `v0.1.0`?** Because the `v0.2.0` APK is signed with a rotated permanent release keystore (`5d595283...`), Android will block an in-place overwrite. Export any CSV audit ledger you wish to keep, **uninstall `v0.1.0` first**, and then install `v0.2.0`.
+> **Upgrading?** `v0.2.0+` is signed with the permanent release keystore (`5d595283...`), so upgrading from `v0.2.0` works in place. If `v0.1.0` or an older debug build is installed, Android will block the overwrite: export any CSV audit ledger you wish to keep, **uninstall it first**, and then install `v0.3.0`.
 
 - If prompted, allow your browser or file manager to **"Install unknown apps"**.
 - If Google Play Protect displays *"Unrecognized developer"*, tap **More details** ➔ **Install anyway** (standard for sideloaded beta builds).
@@ -42,16 +42,16 @@ As a dogfood tester, your role is simply to use your everyday apps and websites 
 
 ---
 
-## 💻 Windows Desktop Installation & Setup (`v3.0.0`, Windows 10/11 x64)
+## 💻 Windows Desktop Installation & Setup (`v0.3.0`, Windows 10/11 x64)
 
 ### 1. Download & Verify Hash
-- **GitHub Release (`v0.2.0-dogfood`):** https://github.com/humblerebel84-cpu/pg-community-hub/releases/tag/v0.2.0-dogfood  
-  *(Direct Installer: `https://github.com/humblerebel84-cpu/pg-community-hub/releases/download/v0.2.0-dogfood/PersonaGuardian-v3.0.0-Setup.exe`)*
-- **File Size:** `6,231,095 bytes` (5.94 MB)
-- **SHA-256 Checksum Proof:** `3cec0bbc791b697b45757b25053c8a9395d5e4da1ee1844471ac070a3c0861a7`
+- **GitHub Release (`v0.3.0-dogfood`):** https://github.com/humblerebel84-cpu/pg-community-hub/releases/tag/v0.3.0-dogfood  
+  *(Direct Installer: `https://github.com/humblerebel84-cpu/pg-community-hub/releases/download/v0.3.0-dogfood/PersonaGuardian-v0.3.0-Setup.exe`)*
+- **File Size:** `6,225,101 bytes` (5.94 MB)
+- **SHA-256 Checksum Proof:** `98172e14a10c7927a4b78ab3409530542450841cd6cc275dbbff304c22fc956b`
 - **Verify in PowerShell before running:**
   ```powershell
-  (Get-FileHash .\PersonaGuardian-v3.0.0-Setup.exe -Algorithm SHA256).Hash
+  (Get-FileHash .\PersonaGuardian-v0.3.0-Setup.exe -Algorithm SHA256).Hash
   ```
 
 ### 2. Unsigned Beta & Service Notes
@@ -59,6 +59,21 @@ As a dogfood tester, your role is simply to use your everyday apps and websites 
 2. **Service Elevation (UAC):** On first launch from the Start Menu, accept the Windows UAC prompt so `guardian-daemon` can manage `WinTUN` virtual networking and `WFP` packet filters cleanly.
 3. **Tag-Manager Fast-Fail:** Synchronous web tag/consent managers (e.g., `googletagmanager.com`, `tags.tiqcdn.com`, `assets.adobedtm.com`) fast-fail immediately rather than stalling in the tarpit so enterprise and banking websites render without blank-screen delays.
 4. **Clean Uninstall Rule:** Always disable the **Persistent Kill Switch** and stop protection inside Persona Guardian **before** running the uninstaller so adapter DNS and WFP filters revert cleanly.
+
+---
+
+## 🌐 Browser Extension Installation & Setup (Chrome / Firefox, `0.3.0`)
+
+The extension ships the same on-device filtering in a compact **4-tab popup** — **Shield · Profile · Activity · Settings** (the former split Intel/Paper/Persona tabs are unified) — and syncs with the Windows desktop app: the footer shows **“Synced with Windows: <Profile>”** when the desktop app is connected and **“Standalone Mode”** otherwise. Tracker filtering uses the public **`pg-blocklists` v8 (1,197 domains)**.
+
+### Chrome / Chromium (Manifest V3)
+1. Download `persona-guardian-chrome-0.3.0.zip` and verify: `(Get-FileHash .\persona-guardian-chrome-0.3.0.zip -Algorithm SHA256).Hash` → `489216e268b7400ba798f567a3c5ef0399bc5d1484b43c76bd1e4e192782009c` (119,868 bytes / 0.11 MB).
+2. Extract the zip to a folder, open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select the extracted folder.
+3. Per-site allowlisting lives on the **Shield** tab (**Allowlist Site**); Canvas / WebGL / Audio / Timezone / URL-Cleaner defenses are real toggles under the same tab.
+
+### Firefox (Manifest V3)
+1. Download `persona-guardian-firefox-0.3.0.zip` and verify: `(Get-FileHash .\persona-guardian-firefox-0.3.0.zip -Algorithm SHA256).Hash` → `be3c23e28b52d98e4c078201870e1107d1fbad4d824d152770fa94e88a592f31` (601,290 bytes / 0.57 MB).
+2. Open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**, and pick `manifest.json` from the extracted folder. Note: Firefox removes temporarily loaded add-ons on restart — reload after each browser restart.
 
 ---
 
@@ -109,12 +124,12 @@ The Identity Vault lets you partition apps into isolated digital personas with d
 
 ---
 
-## 🧪 Exploring Advanced Capabilities & `v0.2.0` Forensic CSV
+## 🧪 Exploring Advanced Capabilities & `v0.3.0` Forensic CSV
 
 | Feature | Where to Find | What It Does |
 | :--- | :--- | :--- |
 | **1-Tap Grace Valve** | Shield Tab ➔ **"Relax 15 min"** | If a web page or checkout breaks due to an aggressive ad link, tap *Relax 15 min*. Blocking pauses temporarily and automatically re-arms fail-closed. |
-| **16-Col Forensic CSV** | Audit / Paper Trail ➔ **Export** | Includes `Detection Source` (`BLOCKLIST`, `MLP_BRAIN`, `ADAPTIVE_LEARNER`, `GOLDEN_ANCHOR`), `QUIC_FALLBACK` separation, `UPSTREAM_ERROR`, and `Unresolved IP` accuracy (decoy noise is excluded by default). |
+| **16-Col Forensic CSV** | Audit / Paper Trail ➔ **Export** | Includes `Detection Source` (`BLOCKLIST`, `MLP_BRAIN`, `ADAPTIVE_LEARNER`, `GOLDEN_ANCHOR`), `QUIC_FALLBACK` separation, `UPSTREAM_ERROR`, `Unresolved IP` accuracy, and honest **`Measured Delay (ms)`** timings (synthetic latency fallbacks removed in `v0.3.0`; decoy noise is excluded by default). |
 | **Aggressive Tarpitting** | Settings ➔ **Aggressive Tarpitting** | Actively stalls background tracker beacons before dropping them, slowing down data exfiltration pipelines without stalling foreground tag managers. |
 | **Full-Tunnel Mode** | Settings ➔ **Full-Tunnel Mode** | Routes all system IP packets (`0.0.0.0/0`) through our hand-rolled TUN packet engine for TLS SNI / QUIC inspection (Android defaults to lightweight Smart DNS). |
 | **Honeytoken Canaries** | Audit ➔ **Honeytokens** | View decoy credentials generated on-device. If a shady app steals a planted token and uses it on the web, a high-priority alarm notification fires immediately. |
@@ -143,11 +158,11 @@ The Identity Vault lets you partition apps into isolated digital personas with d
 ## ❓ Encountering Installation or Sideloading Issues?
 
 1. **"App not installed" / Signature Conflict (Android):**
-   - If `v0.1.0` or an older debug build is installed, uninstall it first: *Settings ➔ Apps ➔ Persona Guardian ➔ Uninstall*, then install `PersonaGuardian-v0.2.0-dogfood.apk`.
+   - If `v0.1.0` or an older debug build is installed, uninstall it first: *Settings ➔ Apps ➔ Persona Guardian ➔ Uninstall*, then install `PersonaGuardian-v0.3.0-dogfood.apk`.
 2. **Private DNS Conflict (Android):**
    - If your phone has Android Private DNS enabled (*Settings ➔ Network & Internet ➔ Private DNS* set to a custom provider like `dns.adguard.com`), set it to **"Automatic"** or **"Off"** so Android delegates DNS to Persona Guardian's virtual stack.
 3. **Windows SmartScreen Blocked Launch:**
-   - Because `PersonaGuardian-v3.0.0-Setup.exe` is an unsigned beta binary, click **More info** ➔ **Run anyway**.
+   - Because `PersonaGuardian-v0.3.0-Setup.exe` is an unsigned beta binary, click **More info** ➔ **Run anyway**.
 
 ---
 

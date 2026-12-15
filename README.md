@@ -1,32 +1,35 @@
 # Persona Guardian — Community Hub 🛡️
 
-Official hub for the **Persona Guardian Community Dogfooding Program** (`v0.2.0-dogfood`) — an on-device privacy engine that eliminates cross-app tracking, ad-broker correlation, and hardware fingerprinting without a remote proxy.
+Official hub for the **Persona Guardian Community Dogfooding Program** (`v0.3.0-dogfood`) — an on-device privacy engine that eliminates cross-app tracking, ad-broker correlation, and hardware fingerprinting without a remote proxy.
 
 ---
 
 ## 📥 Downloads (Official Sources)
 
-- **GitHub Releases (`v0.2.0-dogfood`, Android + Windows):** https://github.com/humblerebel84-cpu/pg-community-hub/releases/tag/v0.2.0-dogfood
+- **GitHub Releases (`v0.3.0-dogfood`, Android + Windows + Browser Extension):** https://github.com/humblerebel84-cpu/pg-community-hub/releases/tag/v0.3.0-dogfood
 - **Canonical Android Beta Portal:** https://pg-api-111313389599.asia-south1.run.app/download
 
 | Platform | File & Version | Size | SHA-256 | Signing / Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **Android 8.0+ (API 26)** | [`PersonaGuardian-v0.2.0-dogfood.apk`](https://github.com/humblerebel84-cpu/pg-community-hub/releases/download/v0.2.0-dogfood/PersonaGuardian-v0.2.0-dogfood.apk) (`0.2.0`, `versionCode 2`) | 23,411,224 bytes (22.33 MB) | `6d5bfe8fa791837b6e05421d02cf524281b8bd42e4bc63812328e111bed3b4f3` | Release keystore `CN=Persona Guardian` (`5d595283...`) |
-| **Windows 10/11 (x64)** | [`PersonaGuardian-v3.0.0-Setup.exe`](https://github.com/humblerebel84-cpu/pg-community-hub/releases/download/v0.2.0-dogfood/PersonaGuardian-v3.0.0-Setup.exe) (Desktop `v3.0.0`, `v0.2.0-dogfood` release) | 6,231,095 bytes (5.94 MB) | `3cec0bbc791b697b45757b25053c8a9395d5e4da1ee1844471ac070a3c0861a7` | **Unsigned beta** (SmartScreen: *More info* ➔ *Run anyway*) |
+| **Android 8.0+ (API 26)** | [`PersonaGuardian-v0.3.0-dogfood.apk`](https://github.com/humblerebel84-cpu/pg-community-hub/releases/download/v0.3.0-dogfood/PersonaGuardian-v0.3.0-dogfood.apk) (`0.3.0`, `versionCode 3`) | 23,307,107 bytes (22.23 MB) | `7681f5aa96ef868ad9257adea3cd4086f3b7b499829932773542bcd77e31ac02` | Release keystore `CN=Persona Guardian` (`5d595283...`) |
+| **Windows 10/11 (x64)** | [`PersonaGuardian-v0.3.0-Setup.exe`](https://github.com/humblerebel84-cpu/pg-community-hub/releases/download/v0.3.0-dogfood/PersonaGuardian-v0.3.0-Setup.exe) (Desktop `v0.3.0`, `v0.3.0-dogfood` release) | 6,225,101 bytes (5.94 MB) | `98172e14a10c7927a4b78ab3409530542450841cd6cc275dbbff304c22fc956b` | **Unsigned beta** (SmartScreen: *More info* ➔ *Run anyway*) |
+| **Chrome / Chromium (MV3)** | [`persona-guardian-chrome-0.3.0.zip`](https://github.com/humblerebel84-cpu/pg-community-hub/releases/download/v0.3.0-dogfood/persona-guardian-chrome-0.3.0.zip) (Extension `0.3.0`) | 119,868 bytes (0.11 MB) | `489216e268b7400ba798f567a3c5ef0399bc5d1484b43c76bd1e4e192782009c` | Unsigned — extract & *Load unpacked* via `chrome://extensions` (Developer mode) |
+| **Firefox (MV3)** | [`persona-guardian-firefox-0.3.0.zip`](https://github.com/humblerebel84-cpu/pg-community-hub/releases/download/v0.3.0-dogfood/persona-guardian-firefox-0.3.0.zip) (Extension `0.3.0`) | 601,290 bytes (0.57 MB) | `be3c23e28b52d98e4c078201870e1107d1fbad4d824d152770fa94e88a592f31` | Unsigned — *Load Temporary Add-on* via `about:debugging` |
 
 > [!IMPORTANT]
-> - **Upgrading from Android `v0.1.0`?** `v0.2.0` uses a newly rotated permanent release keystore (`5d595283...`). Export your CSV audit ledger if desired, **uninstall `v0.1.0` first**, and then install `v0.2.0`.
+> - **Upgrading from Android `v0.1.0`?** `v0.2.0+` is signed with the permanent release keystore (`5d595283...`). Export your CSV audit ledger if desired, **uninstall `v0.1.0` first**, and then install `v0.3.0`. Upgrading from `v0.2.0` works in place (same keystore).
 > - **Beta Reality Check:**
 >   1. **Windows Installer is currently unsigned** while awaiting an Authenticode cert — Windows SmartScreen will display *"Windows protected your PC"*. Click **More info** ➔ **Run anyway**. Always stop protection & disable the persistent kill switch before uninstalling on Windows.
 >   2. **Android defaults to lightweight Smart DNS**, with **Full-Tunnel Mode** opt-in under *Settings* for IP/SNI/UDP/QUIC inspection.
->   3. **What's new in `v0.2.0-dogfood`:** 16-column forensic CSV export with **Detection Source** (`BLOCKLIST`, `MLP_BRAIN`, `ADAPTIVE_LEARNER`, `GOLDEN_ANCHOR`), **QUIC_FALLBACK** separated from tracker block metrics, **`Unresolved IP`** for raw/shared CDN IPs (never guessed from the calling app), **`UPSTREAM_ERROR`** separation, carrier **VoWiFi** protection (`*.pub.3gppnetwork.org`), domain-first corporate entity attribution, decoy noise excluded from forensic ledgers/ML, and **tag-manager fast-fail** on Windows/desktop to eliminate blank page stalls.
+>   3. **What's new in `v0.3.0-dogfood`:** one **unified calm UI/UX across every platform** — Android now uses **4 flat tabs** (Shield · Profiles · Activity · Settings), Windows **5 flat tabs** (Shield · Profiles · Activity · Hardware · Settings), and the browser extension unifies into **4 tabs** (Shield · Profile · Activity · Settings) with per-site allowlisting. Counters are **measured** (Today / Session / Total computed from the same store), the forensic CSV reports honest **`Measured Delay (ms)`** (synthetic latency fallbacks removed), self/decoy traffic is excluded from ledgers, and the tracker blocklist stays at **v8 — 1,197 domains**.
 
 **Verify before installing:**
 - **Windows (PowerShell):**
-  - APK: `(Get-FileHash .\PersonaGuardian-v0.2.0-dogfood.apk -Algorithm SHA256).Hash`
-  - Installer: `(Get-FileHash .\PersonaGuardian-v3.0.0-Setup.exe -Algorithm SHA256).Hash`
-- **Windows (`certutil`):** `certutil -hashfile PersonaGuardian-v0.2.0-dogfood.apk SHA256`
-- **macOS / Linux:** `shasum -a 256 PersonaGuardian-v0.2.0-dogfood.apk`
+  - APK: `(Get-FileHash .\PersonaGuardian-v0.3.0-dogfood.apk -Algorithm SHA256).Hash`
+  - Installer: `(Get-FileHash .\PersonaGuardian-v0.3.0-Setup.exe -Algorithm SHA256).Hash`
+  - Extension: `(Get-FileHash .\persona-guardian-chrome-0.3.0.zip -Algorithm SHA256).Hash` / `(Get-FileHash .\persona-guardian-firefox-0.3.0.zip -Algorithm SHA256).Hash`
+- **Windows (`certutil`):** `certutil -hashfile PersonaGuardian-v0.3.0-dogfood.apk SHA256`
+- **macOS / Linux:** `shasum -a 256 PersonaGuardian-v0.3.0-dogfood.apk`
 
 Full checksum record: [checksums.txt](checksums.txt)
 
