@@ -1,0 +1,65 @@
+name: Broken app or website
+description: Report an app or website that fails to load or work while protection is enabled.
+title: "[Broken App/Site]: "
+labels:
+  - bug
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - Windows
+        - Chrome/Edge Extension
+        - Firefox Extension
+    validations:
+      required: true
+  - type: input
+    id: app_or_site
+    attributes:
+      label: App or website name
+      placeholder: "Example: banking app or login page"
+    validations:
+      required: true
+  - type: input
+    id: domain
+    attributes:
+      label: Domain (if known)
+      placeholder: example.com
+    validations:
+      required: false
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - Smart DNS
+        - Full Tunnel
+    validations:
+      required: true
+  - type: dropdown
+    id: allowlist_or_pause_fixed
+    attributes:
+      label: Did allowlisting/pausing fix it?
+      options:
+        - "Yes"
+        - "No"
+        - Not tried
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostic_summary
+    attributes:
+      label: Diagnostic Summary
+      description: In Settings, choose Copy Diagnostic Summary, review the summary before pasting it here, and remove any private data.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional details
+      description: Describe what failed and any error message shown.
+    validations:
+      required: false

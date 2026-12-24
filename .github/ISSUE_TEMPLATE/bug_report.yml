@@ -1,0 +1,70 @@
+name: Bug report
+description: Report a reproducible defect in Persona Guardian.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include sensitive information such as visited domains, IP addresses, tokens, or ledger rows. Use Settings -> Copy Diagnostic Summary and review the text before pasting it below.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - Windows
+        - Chrome/Edge Extension
+        - Firefox Extension
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: v0.4.0-dogfood
+    validations:
+      required: true
+  - type: dropdown
+    id: protection_mode
+    attributes:
+      label: Protection Mode
+      options:
+        - Smart DNS
+        - Full Tunnel
+        - Standalone Extension
+        - Synced with Windows
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostic_summary
+    attributes:
+      label: Diagnostic Summary
+      description: In Settings, choose Copy Diagnostic Summary, review the summary before pasting it here, and remove any private data.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: List the shortest steps that reproduce the problem.
+      placeholder: |
+        1. Open ...
+        2. Toggle ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual_behavior
+    attributes:
+      label: Actual Behavior
+    validations:
+      required: true

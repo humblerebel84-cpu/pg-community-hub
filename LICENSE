@@ -1,0 +1,29 @@
+# Persona Guardian Pre-Release Evaluation & Distribution License
+
+Copyright 2026 Persona Guardian. All rights reserved.
+
+This license applies to the pre-release software, installers, browser extension packages, checksums, and documentation distributed from the official Persona Guardian public hub.
+
+## Grant
+
+Subject to this license, you are granted a personal, revocable, non-exclusive, non-transferable, non-commercial license to download, install, and evaluate the software for testing and feedback purposes. You may inspect and test the software for evaluation and good-faith security research consistent with the repository Security Policy and applicable law.
+
+## Conditions
+
+- Download software only from the official GitHub Releases at `https://github.com/humblerebel84-cpu/pg-community-hub/releases` and verify the published SHA-256 checksum before installing.
+- Do not sell, rent, sublicense, or commercially redistribute the software or modified builds.
+- Do not impersonate the project or present unofficial builds as official releases.
+- Retain this license and copyright notice with any permitted copy.
+- The software is provided for evaluation and may change or be withdrawn at any time.
+
+## No Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. YOU USE THE PRE-RELEASE SOFTWARE AT YOUR OWN RISK.
+
+## Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER AND CONTRIBUTORS SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES, OR FOR LOSS OF DATA, PROFITS, OR BUSINESS INTERRUPTION, ARISING FROM OR RELATED TO THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. THE TOTAL LIABILITY FOR ANY CLAIM SHALL NOT EXCEED THE AMOUNT PAID FOR THE SOFTWARE, WHICH IS ZERO FOR EVALUATION COPIES.
+
+## Reservations
+
+All rights not expressly granted by this license are reserved by the copyright holder. This license does not grant rights to use the Persona Guardian name, logos, or release channels in a way that suggests endorsement or official status.

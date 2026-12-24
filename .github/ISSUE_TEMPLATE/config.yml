@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub Discussions
+    url: https://github.com/humblerebel84-cpu/pg-community-hub/discussions
+    about: Ask questions and discuss Persona Guardian with the community.
+  - name: Private Security Advisories
+    url: https://github.com/humblerebel84-cpu/pg-community-hub/security/advisories/new
+    about: Report security vulnerabilities privately.

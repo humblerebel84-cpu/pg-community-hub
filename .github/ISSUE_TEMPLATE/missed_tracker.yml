@@ -1,0 +1,39 @@
+name: Missed tracker
+description: Report a tracker domain or endpoint that was not blocked or tarpitted.
+title: "[Missed Tracker]: "
+labels:
+  - tracker
+body:
+  - type: input
+    id: tracker_domain
+    attributes:
+      label: Tracker domain or endpoint
+      placeholder: tracker.example
+    validations:
+      required: true
+  - type: input
+    id: observed_in
+    attributes:
+      label: Where observed (app/site)
+      description: Name the app, website, or flow where the endpoint was seen.
+      placeholder: "Example: shopping app or news site"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - Windows
+        - Chrome/Edge Extension
+        - Firefox Extension
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes for pg-blocklists
+      description: Include the action you expected and any safe reproduction context. Do not include tokens or private account data.
+    validations:
+      required: false
